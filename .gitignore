@@ -1,0 +1,21 @@
+# Python artifacts & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Streamlit secrets (keep .streamlit/config.toml tracked)
+.streamlit/secrets.toml
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
